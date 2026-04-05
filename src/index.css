@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global styles */
+body {
+  @apply bg-darkBg text-lightText font-sans overflow-x-hidden;
+}
+
+/* Links */
+a {
+  @apply transition-colors duration-300 hover:text-accentStart;
+}
+
+/* Gradient text for headings */
+.gradient-text {
+  background: linear-gradient(90deg, #8b5cf6, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.btn {
+  @apply px-5 py-2 rounded-lg font-semibold text-white shadow-md;
+  background: linear-gradient(90deg, #8b5cf6, #6366f1);
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+.float {
+  animation: float 3.5s ease-in-out infinite;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+/* Card styles */
+.card {
+  @apply bg-darkCard border border-borderDark rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all;
+}
+
+/* Optional glassy effect */
+.glass {
+  background: rgba(30, 30, 30, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+}
